@@ -41,16 +41,17 @@ const About = () => {
           <H1>About Me</H1>
           <AboutInfo>
             <AboutInfoP>
-              With 1.5 years of experience in software engineering, expertise
-              lies in application layers, presentation layers, and databases.
-              Proficient in problem-solving and possessing a strong aptitude,
-              focus remains on continuous improvement. Thriving in dynamic
-              environments, collaboration with multidisciplinary teams fosters
-              innovation. Passionate about skill refinement and staying updated
-              on industry trends. Committed to delivering high-quality software
-              products aligning with user requirements and business objectives.
-              Embracing challenges and opportunities for growth, aim is to
-              positively contribute to projects and organizations engaged with.
+              I'm a Full Stack Engineer with 4 years of professional experience
+              building scalable, user-focused web applications. My expertise
+              spans frontend and backend development, Micro Frontend
+              Architecture, application architecture, API integration, and cloud
+              deployment. I enjoy solving complex engineering challenges,
+              optimizing application performance, and building reusable,
+              maintainable solutions. I also leverage AI-powered development
+              tools to improve coding efficiency, debugging, and test
+              automation. I'm passionate about continuous learning, exploring
+              modern technologies, and collaborating with teams to deliver
+              impactful software solutions.
             </AboutInfoP>
           </AboutInfo>
           <HeaderUl>

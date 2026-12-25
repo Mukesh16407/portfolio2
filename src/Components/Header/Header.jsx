@@ -24,10 +24,11 @@ const Banner = () => {
             />
           </TypeWriterH1>
           <P>
-            A dedicated full-stack developer with 1.5 years of experience in
-            frontend development at Softmind. Skilled in the MERN stack through
-            training at Masai School, eager to join a startup and contribute
-            effectively.
+            Full Stack Engineer with 4 years of professional experience building
+            scalable enterprise applications. Experienced in application
+            architecture, performance optimization, cloud deployment, and CI/CD.
+            Skilled in leveraging AI tools for coding, debugging, testing, and
+            automation.
           </P>
           <HeaderButtons>
             <A
